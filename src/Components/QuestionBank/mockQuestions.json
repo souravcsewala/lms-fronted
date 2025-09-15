@@ -1,0 +1,27 @@
+[
+    {
+      "id": 1,
+      "question": "What is the most likely treatment for a teenager with morning collapse and limb jerks?",
+      "options": ["Clobazam", "Diazepam", "Valproate", "Lamotrigine"],
+      "answer": 1,
+      "specialty": "Neurology",
+      "familiarity": "High"
+    },
+    {
+      "id": 2,
+      "question": "Which electrolyte abnormality is associated with muscle cramps?",
+      "options": ["Hypokalemia", "Hyperkalemia", "Hyponatremia", "Hypernatremia"],
+      "answer":1,
+      "specialty": "Renal",
+      "familiarity": "Medium"
+    },
+    {
+      "id": 3,
+      "question": "Which medication is first-line for status epilepticus?",
+      "options": ["Lorazepam", "Phenytoin", "Clobazam", "Phenobarbital"],
+      "answer": 1,
+      "specialty": "Neurology",
+      "familiarity": "Low"
+    }
+  ]
+  
